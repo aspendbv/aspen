@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desbravadores · Clube Aspen</title>
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="cabecalho-pagina">
+  <div class="container">
+    <span class="eyebrow">Princípios do movimento</span>
+    <h1>Ser Desbravador</h1>
+    <p>O voto, a lei, o alvo, o lema e o compromisso que guiam cada desbravador.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container pilha">
+
+    <div class="painel">
+      <h3>Voto</h3>
+      <p class="destaque">Pela graça de Deus, serei puro, bondoso e leal; guardarei a lei do Desbravador, serei servo de Deus e amigo de todos.</p>
+    </div>
+
+    <div class="grade g2">
+      <div class="painel">
+        <h3>Alvo</h3>
+        <p class="destaque">A mensagem do advento a todo o mundo na minha geração</p>
+        <p>Meu compromisso é mostrar Cristo para o maior número de pessoas, sem perda de tempo, ajudando-os a prepararem-se para Sua volta.</p>
+      </div>
+      <div class="painel">
+        <h3>Lema</h3>
+        <p class="destaque">O amor de Cristo me motiva</p>
+        <p>É o amor de Cristo que me motiva a ser uma pessoa melhor, e também ajudar meus amigos para isso.</p>
+      </div>
+    </div>
+
+    <div class="painel">
+      <h3>Objetivo</h3>
+      <p class="destaque">Salvar do pecado e guiar no serviço</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao clara">
+  <div class="container">
+    <h2 class="titulo-secao">A Lei do Desbravador</h2>
+    <p class="subtitulo">A lei do Desbravador ordena-me:</p>
+    <div class="grade g2 lei">
+      <div class="cartao"><h3>Observar a devoção matinal</h3><p>Farei oração e estudo individual da Bíblia cada dia.</p></div>
+      <div class="cartao"><h3>Cumprir fielmente a parte que me corresponde</h3><p>Pelo poder de Deus ajudarei os outros e farei o meu dever e compartilharei honestamente onde estiver.</p></div>
+      <div class="cartao"><h3>Cuidar de meu corpo</h3><p>Serei temperante em todas as coisas e lutarei para alcançar uma alta norma de aptidão física.</p></div>
+      <div class="cartao"><h3>Manter a consciência limpa</h3><p>Não mentirei, roubarei ou enganarei. Aborrecerei a conversa suja ou maus pensamentos.</p></div>
+      <div class="cartao"><h3>Ser cortês e obediente</h3><p>Serei bondoso e atencioso para com os outros, refletindo o amor de Jesus em todas as minhas associações com os outros.</p></div>
+      <div class="cartao"><h3>Andar com reverência na casa de Deus</h3><p>Em qualquer reunião devocional estarei quieto, compenetrado e reverente.</p></div>
+      <div class="cartao"><h3>Ter sempre um cântico no coração</h3><p>Serei alegre e feliz e que a influência de minha vida seja como o Sol radiante para os outros.</p></div>
+      <div class="cartao"><h3>Ir aonde Deus mandar</h3><p>Sempre estarei disposto a compartilhar a minha fé e sair fazendo o bem como Jesus fez.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container grade g2">
+    <div class="painel">
+      <h3>Voto de Fidelidade à Bíblia</h3>
+      <p class="destaque">Prometo fidelidade à Bíblia, à sua mensagem, de um Salvador crucificado ressurreto e prestes a vir, doador de vida e liberdade a todos que nEle crêem.</p>
+    </div>
+    
+<div class="cartao ouro">
+    <h3>Hino dos Desbravadores</h3>
+    <p>
+        Nós somos os Desbravadores<br>
+        Os servos do Rei dos reis<br>
+        Sempre avante assim marchamos<br>
+        Fiéis às Suas leis<br>
+        Devemos ao mundo anunciar<br>
+        As novas da salvação<br>
+        Que Cristo virá em breve dar o galardão
+    </p>
+</div>
+  </div>
+</section>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module">
+  import { iniciarPagina } from "./layout.js";
+  iniciarPagina("desbravadores");
+</script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>

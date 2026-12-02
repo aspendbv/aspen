@@ -1,0 +1,51 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function logado() {
+      return request.auth != null;
+    }
+
+    function meuPerfil() {
+      return get(/databases/$(database)/documents/usuarios/$(request.auth.uid)).data;
+    }
+
+    function aprovado() {
+      return logado()
+        && exists(/databases/$(database)/documents/usuarios/$(request.auth.uid))
+        && meuPerfil().status == 'aprovado';
+    }
+
+    function lider() {
+      return aprovado() && meuPerfil().cargo == 'lider';
+    }
+
+    // Perfis dos integrantes
+    match /usuarios/{uid} {
+      // Cada pessoa lê o próprio perfil; membros aprovados leem todos
+      allow read: if (logado() && request.auth.uid == uid) || aprovado();
+
+      // Cadastro novo: sempre pendente e integrante (ninguém se aprova sozinho)
+      allow create: if logado()
+        && request.auth.uid == uid
+        && request.resource.data.status == 'pendente'
+        && request.resource.data.cargo == 'integrante';
+
+      // O líder altera tudo; o integrante altera só os dados do próprio perfil
+      allow update: if lider()
+        || (aprovado()
+            && request.auth.uid == uid
+            && request.resource.data.diff(resource.data).affectedKeys()
+                 .hasOnly(['nome', 'fotoURL', 'descricao', 'feitas', 'faltam']));
+
+      allow delete: if lider();
+    }
+
+    // Agenda: qualquer visitante lê; só o líder escreve
+    // (no futuro, a diretoria pode ganhar permissão aqui)
+    match /eventos/{id} {
+      allow read: if true;
+      allow write: if lider();
+    }
+  }
+}

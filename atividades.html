@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atividades · Clube Aspen</title>
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="cabecalho-pagina">
+  <div class="container">
+    <span class="eyebrow">Aprender · Servir · Crescer</span>
+    <h1>Atividades</h1>
+    <p>Do acampamento à formação espiritual: o que vivemos no Aspen.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container">
+    <div class="grade g3">
+      <div class="cartao ouro"><div class="num">01</div><h3>Técnicas mateiras</h3><p>Habilidades para viver e se orientar ao ar livre, com segurança e respeito à natureza.</p></div>
+      <div class="cartao ouro"><div class="num">02</div><h3>Bushcraft</h3><p>Aprender a se virar na mata, usando o que a natureza oferece de forma consciente.</p></div>
+      <div class="cartao ouro"><div class="num">03</div><h3>Acampamentos</h3><p>Fins de semana de aventura e convivência, onde nascem amizades e histórias para contar.</p></div>
+      <div class="cartao ouro"><div class="num">04</div><h3>Ordem unida</h3><p>Postura, disciplina e trabalho em equipe, aprendidos marchando juntos.</p></div>
+      <div class="cartao ouro"><div class="num">05</div><h3>Civismo</h3><p>Respeito pelas pessoas, pelos símbolos e pela comunidade onde vivemos.</p></div>
+      <div class="cartao ouro"><div class="num">06</div><h3>Recreação</h3><p>Jogos e brincadeiras para aprender se divertindo e fortalecer a amizade.</p></div>
+      <div class="cartao ouro"><div class="num">07</div><h3>Especialidades</h3><p>Conhecimentos e habilidades práticos em várias áreas. Cada conquista aumenta o progresso do desbravador.</p></div>
+      <div class="cartao ouro"><div class="num">08</div><h3>Formação espiritual</h3><p>Estudo da Bíblia, oração e momentos de reflexão para fortalecer a fé.</p></div>
+      <div class="cartao ouro"><div class="num">09</div><h3>Ações sociais</h3><p>Campanhas e mutirões para ajudar quem precisa, como a Campanha do Agasalho e o Mutirão de Natal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao clara">
+  <div class="container">
+    <h2 class="titulo-secao">Agenda</h2>
+    <p class="subtitulo">Próximos eventos e atividades do clube.</p>
+    <div class="lista" id="eventosProximos"><p class="vazio">Carregando agenda...</p></div>
+
+    <div id="blocoPassados" hidden style="margin-top:48px">
+      <h3>Realizados recentemente</h3>
+      <div class="lista" id="eventosPassados"></div>
+    </div>
+  </div>
+</section>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module" src="atividades.js"></script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>

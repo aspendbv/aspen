@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · Clube Aspen</title>
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="cabecalho-pagina">
+  <div class="container">
+    <span class="eyebrow">Área do membro</span>
+    <h1>Entrar</h1>
+    <p>Acesse seu perfil, suas especialidades e seu progresso. Novos cadastros são analisados pela liderança.</p>
+  </div>
+</section>
+
+<main class="secao">
+  <div class="container">
+    <div class="cartao cartao-login">
+      <div class="abas" role="tablist">
+        <button type="button" class="aba ativa" id="abaEntrar">Entrar</button>
+        <button type="button" class="aba" id="abaCadastro">Criar conta</button>
+      </div>
+
+      <form id="formAuth">
+        <div id="campoNome" hidden>
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" maxlength="60" autocomplete="name">
+        </div>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" autocomplete="email" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" autocomplete="current-password" minlength="6" required>
+
+        <button type="submit" id="botaoEnviar" class="btn btn-largo">Entrar</button>
+        <button type="button" id="botaoRecuperar" class="btn btn-claro btn-largo">Esqueci minha senha</button>
+        <p id="mensagem" class="msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module" src="entrar.js"></script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>

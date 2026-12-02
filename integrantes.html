@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integrantes · Clube Aspen</title>
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="cabecalho-pagina">
+  <div class="container">
+    <span class="eyebrow">Área do membro</span>
+    <h1>Integrantes</h1>
+    <p>Conheça quem faz parte do Clube Aspen.</p>
+  </div>
+</section>
+
+<main id="conteudo" class="secao" hidden>
+  <div class="container">
+    <input type="search" id="busca" class="busca" placeholder="Buscar pelo nome" aria-label="Buscar pelo nome"
+           style="width:100%;min-height:46px;padding:11px 13px;font:inherit;border:1.5px solid #C5D2E0;border-radius:10px">
+    <div id="lista" class="grade g4"><p class="vazio">Carregando integrantes...</p></div>
+  </div>
+</main>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module" src="integrantes.js"></script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>

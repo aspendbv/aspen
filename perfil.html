@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perfil · Clube Aspen</title>
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="cabecalho-pagina">
+  <div class="container">
+    <span class="eyebrow">Área do membro</span>
+    <h1 id="titulo">Meu perfil</h1>
+    <p>Suas informações, especialidades e progresso.</p>
+  </div>
+</section>
+
+<main id="conteudo" class="secao" hidden>
+  <div class="container">
+    <p id="voltar" hidden><a href="integrantes.html">← Voltar aos integrantes</a></p>
+    <div id="vista" class="pilha"></div>
+
+    <form id="formPerfil" class="cartao" hidden>
+      <h2>Editar perfil</h2>
+
+      <label>Foto</label>
+      <div class="foto-edicao">
+        <img id="fotoPrevia" class="foto-perfil" alt="Prévia da foto">
+        <button type="button" id="botaoFoto" class="btn btn-claro">Escolher foto</button>
+        <input type="file" id="arquivoFoto" accept="image/*" hidden>
+      </div>
+
+      <label for="nomeEd">Nome</label>
+      <input type="text" id="nomeEd" maxlength="60" required>
+
+      <label for="feitasIn">Especialidades feitas</label>
+      <div class="linha-form">
+        <input type="text" id="feitasIn" placeholder="Ex.: Nós e amarras">
+        <button type="button" class="btn btn-claro" id="feitasAdd">Adicionar</button>
+      </div>
+      <div class="tags" id="feitasTags"></div>
+
+      <label for="faltamIn">Especialidades que faltam</label>
+      <div class="linha-form">
+        <input type="text" id="faltamIn" placeholder="Ex.: Primeiros socorros">
+        <button type="button" class="btn btn-claro" id="faltamAdd">Adicionar</button>
+      </div>
+      <div class="tags" id="faltamTags"></div>
+
+      <label for="sobreEd">Sobre você</label>
+      <textarea id="sobreEd" maxlength="500"></textarea>
+
+      <div class="botoes" style="margin-top:8px">
+        <button type="submit" id="botaoSalvar" class="btn btn-ouro">Salvar perfil</button>
+        <button type="button" id="botaoCancelar" class="btn btn-claro">Cancelar</button>
+      </div>
+      <p id="msgPerfil" class="msg" role="status"></p>
+    </form>
+  </div>
+</main>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module" src="perfil.js"></script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>

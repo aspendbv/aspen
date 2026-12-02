@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liderança · Clube Aspen</title>
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="cabecalho-pagina">
+  <div class="container">
+    <span class="eyebrow">Área exclusiva</span>
+    <h1>Liderança</h1>
+    <p>Aprove cadastros, gerencie integrantes e atualize a agenda do clube.</p>
+  </div>
+</section>
+
+<main id="conteudo" class="secao" hidden>
+  <div class="container">
+    <div class="abas">
+      <button type="button" class="aba ativa" data-aba="pendentes">Aprovações<span class="contador" id="contador" hidden>0</span></button>
+      <button type="button" class="aba" data-aba="membros">Integrantes</button>
+      <button type="button" class="aba" data-aba="agenda">Agenda</button>
+    </div>
+
+    <section id="aba-pendentes">
+      <h2>Cadastros pendentes</h2>
+      <div class="lista" id="listaPend"></div>
+    </section>
+
+    <section id="aba-membros" hidden>
+      <h2>Gerenciar integrantes</h2>
+      <p class="subtitulo" style="margin-bottom:16px">Altere o cargo, suspenda ou reative o acesso. Para editar dados de um perfil, use “Ver / editar”.</p>
+      <div class="lista" id="listaMembros"></div>
+    </section>
+
+    <section id="aba-agenda" hidden>
+      <h2>Agenda do clube</h2>
+      <form id="formEvento" class="cartao" style="margin-bottom:24px">
+        <h3 id="tituloEvento">Novo evento</h3>
+        <label for="evTitulo">Título</label>
+        <input type="text" id="evTitulo" maxlength="80" required>
+        <div class="duas">
+          <div><label for="evData">Data</label><input type="date" id="evData" required></div>
+          <div><label for="evHora">Horário (opcional)</label><input type="time" id="evHora"></div>
+        </div>
+        <label for="evLocal">Local (opcional)</label>
+        <input type="text" id="evLocal" maxlength="80">
+        <label for="evDesc">Descrição (opcional)</label>
+        <textarea id="evDesc" maxlength="400"></textarea>
+        <div class="botoes">
+          <button type="submit" class="btn btn-ouro" id="botaoEvento">Salvar evento</button>
+          <button type="button" class="btn btn-claro" id="cancelarEvento" hidden>Cancelar edição</button>
+        </div>
+        <p id="msgEvento" class="msg" role="status"></p>
+      </form>
+      <div class="lista" id="listaEventos"></div>
+    </section>
+  </div>
+</main>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module" src="lideranca.js"></script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clube de Desbravadores Aspen · Caxias do Sul</title>
+  <meta name="description" content="Clube de Desbravadores Aspen, de Caxias do Sul – RS. Aventura, amizade e fé desde 2015.">
+  <link rel="icon" href="Aspen.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f2a52">
+</head>
+<body>
+<header id="cabecalho" class="cabecalho"></header>
+
+<section class="hero">
+  <div class="container hero-in">
+    <div>
+      <span class="eyebrow">Caxias do Sul · RS · desde 2015</span>
+      <h1>Clube de Desbravadores <span>Aspen</span></h1>
+      <p class="lead">Aventura, amizade e fé. Um lugar para aprender, servir e crescer ao lado de pessoas que se tornam família.</p>
+      <div class="botoes">
+        <a class="btn btn-ouro" href="historia.html">Conheça nossa história</a>
+        <a class="btn btn-contorno" href="entrar.html">Área do membro</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="Aspen.png" alt="Logo do Clube de Desbravadores Aspen">
+  </div>
+  <svg class="hero-montanhas" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 140V90l120-40 90 45 150-70 140 80 130-55 160 70 150-85 120 60 140-50 130 55V140z" fill="#1B4B80" opacity=".55"/>
+    <path d="M0 140v-30l160-45 120 55 170-65 150 70 170-50 140 45 160-60 130 50 140-35V140z" fill="#F5F7FA"/>
+  </svg>
+</section>
+
+<section class="secao" style="padding-top:24px">
+  <div class="container grade g4">
+    <div class="cartao fato"><strong>25/11/2015</strong><span>Data de fundação do clube</span></div>
+    <div class="cartao fato"><strong>Caxias do Sul</strong><span>Bairro Planalto, Rio Grande do Sul</span></div>
+    <div class="cartao fato"><strong>3ª Região</strong><span>Serra · ACRS</span></div>
+    <div class="cartao fato"><strong>IASD</strong><span>São Víctor Cohab</span></div>
+  </div>
+</section>
+
+<section class="secao clara">
+  <div class="container grade g2" style="align-items:center">
+    <div>
+      <h2 class="titulo-secao">O que é ser Desbravador</h2>
+      <p>Os Desbravadores são um movimento de crianças e adolescentes ligado à Igreja Adventista do Sétimo Dia. No Aspen, cada reunião é uma chance de aprender algo novo, fazer amizades e descobrir que o trabalho em equipe faz toda a diferença.</p>
+      <p>Aqui a aventura anda junto com o serviço e com a fé: acampamentos, especialidades, ações sociais e momentos de estudo da Bíblia e oração.</p>
+      <a class="btn" href="desbravadores.html">Voto, lei, alvo e lema</a>
+    </div>
+    <div class="painel">
+      <h3>Nosso lema</h3>
+      <p class="destaque">O amor de Cristo me motiva</p>
+      <p>É o amor de Cristo que me motiva a ser uma pessoa melhor, e também ajudar meus amigos para isso.</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container">
+    <h2 class="titulo-secao">O que fazemos</h2>
+    <p class="subtitulo">Atividades que formam o caráter, desenvolvem habilidades e criam lembranças para a vida toda.</p>
+    <div class="grade g4">
+      <div class="cartao ouro"><h3>Acampamentos</h3><p>Aventura, convivência e desafios ao ar livre.</p></div>
+      <div class="cartao ouro"><h3>Técnicas mateiras</h3><p>Bushcraft e habilidades para a vida na natureza.</p></div>
+      <div class="cartao ouro"><h3>Especialidades</h3><p>Aprender na prática e conquistar novas habilidades.</p></div>
+      <div class="cartao ouro"><h3>Formação espiritual</h3><p>Estudo da Bíblia, oração e valores para a vida.</p></div>
+    </div>
+    <p style="margin-top:24px"><a href="atividades.html">Ver todas as atividades →</a></p>
+  </div>
+</section>
+
+<section class="secao clara">
+  <div class="container">
+    <h2 class="titulo-secao">Próximos eventos</h2>
+    <p class="subtitulo">A agenda do clube é atualizada pela liderança.</p>
+    <div class="lista" id="eventosHome"><p class="vazio">Carregando agenda...</p></div>
+  </div>
+</section>
+
+<section class="secao escura chamada">
+  <div class="container">
+    <h2>Quer fazer parte?</h2>
+    <p>Para saber dos horários, do local das reuniões e como participar, fale com a gente pelo Instagram.</p>
+    <a class="btn btn-ouro" href="https://www.instagram.com/clubeaspen/" target="_blank" rel="noopener">@clubeaspen no Instagram</a>
+  </div>
+</section>
+
+<footer id="rodape" class="rodape"></footer>
+<script type="module" src="inicio.js"></script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+</body>
+</html>
+
